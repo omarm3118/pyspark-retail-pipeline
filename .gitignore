@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+data/staging/
+output/*
+!output/samples/
+.env
+.DS_Store
+
+# Personal working notes and the assignment brief (not published)
+PLAN.md
+docs/
