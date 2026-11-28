@@ -4,6 +4,8 @@ A local PySpark batch pipeline that cleans retail transaction data, separates re
 
 All business rules are written in **Spark SQL** (`src/retail_pipeline/sql/`). Python only handles the plumbing: start Spark, read the files, run the SQL, write the outputs.
 
+![Pipeline workflow: Bronze, Silver, Gold](images/pipeline_workflow.png)
+
 ---
 
 ## How to run
@@ -33,6 +35,7 @@ It takes about 40 seconds on a laptop. It reads `data/input/`, writes everything
 ```
 ├── run.sh                          one-command run
 ├── requirements.txt                pinned Python packages
+├── images/                         pipeline workflow diagram
 ├── data/input/                     Retail.xlsx, country_lookup.xlsx (source files)
 ├── src/retail_pipeline/
 │   ├── main.py                     pipeline order: convert → load → SQL → write
